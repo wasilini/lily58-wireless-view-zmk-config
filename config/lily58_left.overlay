@@ -1,12 +1,15 @@
 / {
-    right_encoder: encoder_right {
+    dummy_encoder: dummy_encoder {
         compatible = "alps,ec11";
-        status = "disabled";
+        a-gpios = <&pro_micro 18 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&pro_micro 19 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        steps = <80>;
+        status = "okay";
     };
 
     sensors: sensors {
         compatible = "zmk,keymap-sensors";
-        sensors = <&left_encoder &right_encoder>;
+        sensors = <&left_encoder &dummy_encoder>;
         triggers-per-rotation = <20>;
     };
 };
