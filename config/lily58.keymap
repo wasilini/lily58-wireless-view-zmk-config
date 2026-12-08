@@ -79,3 +79,9 @@
         extra_3 { status = "reserved"; };
     };
 };
+
+/ {
+    sensors {
+        sensors = <&left_encoder &dummy_encoder>;
+    };
+};
