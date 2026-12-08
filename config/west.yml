@@ -3,7 +3,7 @@ manifest:
     - name: zmkfirmware
       url-base: https://github.com
     - name: mctechnology17
-      url-base: https://github.com/mctechnology17
+      url-base: https://github.com
   projects:
     - name: zmk
       remote: zmkfirmware
