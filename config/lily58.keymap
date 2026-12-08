@@ -9,6 +9,19 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    dummy_encoder: dummy_encoder {
+        compatible = "alps,ec11";
+        status = "disabled";
+    };
+
+    sensors: sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&left_encoder &dummy_encoder>;
+        triggers-per-rotation = <20>;
+    };
+};
+
+/ {
     keymap {
         compatible = "zmk,keymap";
 
