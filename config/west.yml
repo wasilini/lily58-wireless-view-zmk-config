@@ -1,13 +1,13 @@
 manifest:
   remotes:
     - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
+      url-base: https://github.com
     - name: mctechnology17
-      url-base: https://github.com/mctechnology17
+      url-base: https://github.com
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.0.3
+      revision: v0.3
       import: app/west.yml
     - name: zmk-nice-oled
       remote: mctechnology17
