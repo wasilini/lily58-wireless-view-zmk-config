@@ -11,3 +11,6 @@
         sensors = <&left_encoder &dummy_encoder>;
     };
 };
+&nice_view_spi {
+    cs-gpios = <&pro_micro 0 GPIO_ACTIVE_HIGH>;
+};
