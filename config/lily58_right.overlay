@@ -6,8 +6,8 @@
         steps = <80>;
         status = "okay";
     };
-};
 
-&sensors {
-    sensors = <&dummy_encoder &left_encoder>;
+    sensors {
+        sensors = <&dummy_encoder &left_encoder>;
+    };
 };
