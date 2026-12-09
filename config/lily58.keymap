@@ -89,6 +89,6 @@
 };
 
 &led_strip {
-    chain-length = <56>;
+    chain-length = <68>;
 };
 
